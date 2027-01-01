@@ -1,0 +1,5 @@
+# Keep credentials and machine-local files out of the repo.
+auth.json
+.credentials.json
+*.local
+.DS_Store

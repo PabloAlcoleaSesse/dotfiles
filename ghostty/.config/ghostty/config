@@ -1,0 +1,43 @@
+# Ghostty Configuration - Omarchy Matte Black Theme
+
+font-family = "JetBrainsMono Nerd Font Mono"
+font-size = 14
+font-thicken = true
+
+# Theme & Colors (Matte Black & Muted Pastels)
+background = 121212
+foreground = e0e0e0
+cursor-color = c0caf5
+selection-background = 282828
+selection-foreground = e0e0e0
+
+# Custom Palette Definition (Matte / Pastel Catppuccin / Omarchy palette)
+palette = 0=#1e1e1e
+palette = 1=#ff6b65
+palette = 2=#74c766
+palette = 3=#ffd84a
+palette = 4=#6fa8ff
+palette = 5=#ff7fae
+palette = 6=#7dcfff
+palette = 7=#c0caf5
+palette = 8=#414868
+palette = 9=#f7768e
+palette = 10=#73daca
+palette = 11=#e0af68
+palette = 12=#7aa2f7
+palette = 13=#bb9af7
+palette = 14=#7dcfff
+palette = 15=#c0caf5
+
+# Window styling
+window-padding-x = 14
+window-padding-y = 12
+background-opacity = 0.60
+background-blur = 20
+window-colorspace = "srgb"
+macos-titlebar-style = "transparent"
+
+# Features
+cursor-style = block
+cursor-style-blink = false
+mouse-hide-while-typing = true
